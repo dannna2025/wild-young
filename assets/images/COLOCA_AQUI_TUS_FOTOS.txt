@@ -1,0 +1,17 @@
+FOTOS DE LAS CATEGORÍAS - TODO LICORES
+
+Coloca tus cuatro imágenes JPG en esta misma carpeta y conserva exactamente estos nombres:
+
+- licores.jpg  -> cuadro de categoría Licores
+- snacks.jpg   -> cuadro de categoría Snacks
+- juegos.jpg   -> cuadro de categoría Juegos
+- packs.jpg    -> cuadro de categoría Packs
+
+Recomendación: usa imágenes horizontales (por ejemplo 1200 x 800 px) y procura que el producto se vea centrado.
+No borres ni cambies los nombres, porque las páginas ya están configuradas para buscarlas aquí.
+
+Ruta: assets/images/
+
+NOTA SOBRE EL CATÁLOGO:
+Las marcas, cantidades y contenidos descritos en los productos son ejemplos para la maqueta académica.
+Puedes cambiarlos por los productos reales que decidas ofrecer.

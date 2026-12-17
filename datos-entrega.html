@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Datos de entrega de tu pedido Wild Young"/>
+  <title>Datos de entrega | Wild Young</title>
+  <link href="styles.css" rel="stylesheet"/>
+<script src="age-gate.js"></script>
+ </head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="nav-caption wild-logo" href="index.html" aria-label="Wild Young - Inicio"><img src="assets/images/logo-wild-young.webp" alt="Wild Young" width="170" height="57"></a>
+      <button aria-label="Abrir menú" class="menu-toggle">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Todo</a></li>
+        <li><a href="licores.html">Licores</a></li>
+        <li><a href="snacks.html">Snacks</a></li>
+        <li><a href="juegos.html">Juegos</a></li>
+        <li><a href="packs.html">Packs</a></li>
+      </ul>
+      <form class="nav-search" action="buscar.html" method="get" role="search">
+     <input type="search" name="q" placeholder="Buscar bebidas, snacks..." aria-label="Buscar productos"/>
+     <button type="submit" aria-label="Buscar">⌕</button>
+    </form>
+    <div class="nav-actions">
+        <a aria-label="Mi cuenta" class="nav-icon" href="cuenta.html"><span class="account-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.8 20c.6-3.6 3.2-5.5 7.2-5.5s6.6 1.9 7.2 5.5"></path></svg></span></a>
+        <a aria-label="Carrito" class="nav-icon" href="carrito.html">🛒</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="page-title">Datos de entrega</div>
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">FINALIZA TU PEDIDO · PASO 1</p>
+          <h1>¿Dónde recibes tu pedido?</h1>
+          <p class="muted">Completa tus datos para continuar con el método de pago.</p>
+        </div>
+        <form id="delivery-form" class="form-panel">
+          <div class="form-grid">
+            <div class="field">
+              <label for="delivery-name">Nombre y apellido</label>
+              <input id="delivery-name" name="name" autocomplete="name" placeholder="Tu nombre completo" required/>
+            </div>
+            <div class="field">
+              <label for="delivery-phone">Celular</label>
+              <input id="delivery-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="999 999 999" required/>
+            </div>
+            <div class="field full">
+              <label for="delivery-address">Dirección de entrega</label>
+              <input id="delivery-address" name="address" autocomplete="street-address" placeholder="Av. / Calle, número, departamento" required/>
+            </div>
+            <div class="field">
+              <label for="delivery-district">Distrito</label>
+              <input id="delivery-district" name="district" placeholder="Tu distrito" required/>
+            </div>
+            <div class="field">
+              <label for="delivery-reference">Referencia (opcional)</label>
+              <input id="delivery-reference" name="reference" placeholder="Cerca de..."/>
+            </div>
+            <div class="field full">
+              <label for="delivery-instructions">Indicaciones para el repartidor (opcional)</label>
+              <input id="delivery-instructions" name="instructions" placeholder="Detalles para encontrar tu dirección"/>
+            </div>
+          </div>
+          <div class="form-actions">
+            <a class="btn btn-light" href="carrito.html">VOLVER AL CARRITO</a>
+            <button class="btn btn-primary" type="submit">CONTINUAR AL PAGO</button>
+          </div>
+          <p class="muted" style="font-size:.78rem;margin-top:15px">Prototipo demostrativo: los datos se guardan únicamente en este navegador.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container"><a class="nav-caption wild-logo" href="index.html" aria-label="Wild Young - Inicio"><img src="assets/images/logo-wild-young.webp" alt="Wild Young" width="170" height="57"></a><p class="muted" style="color:#bbb;margin-top:12px">Todo lo que necesitas para compartir, en un solo lugar.</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

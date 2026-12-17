@@ -1,0 +1,39 @@
+GUIA DE FOTOS EN ESTA CARPETA (assets/images/)
+==============================================
+Todas las fotos HD que enviaste en tus ZIP ya fueron colocadas aqui con estos nombres exactos:
+
+INICIO (index.html):
+- categoria-licores.jpg
+- categoria-snacks.jpg
+- categoria-juegos-corregida.jpg
+- categoria-packs-corregida.jpg
+- home-pack-risas-copas.jpg
+- home-snacks-compartir.jpg
+- home-juego-preguntas.jpg
+- home-seleccion-especial.jpg
+
+LICORES (licores.html):
+- licor-1.jpg -> Tabernero Borgona 750ml
+- licor-2.jpg -> Pack Celebracion Ricadonna / Lays / Princesa
+- licor-3.jpg -> Johnnie Walker Black Label
+- licor-4.jpg -> Pisco Queirolo Acholado
+- licor-5.jpg -> Ron Cartavio Selecto 750ml
+- licor-6.jpg -> Intipalka Malbec 750ml
+
+SNACKS (snacks.html):
+- snack-1.jpg -> Papas Nativas 100g
+- snack-2.jpg -> Mix Frutos Secos 150g
+- snack-3.jpg -> Mix para Compartir Karinto y Chips Platano
+- snack-4.jpg -> Lays Clasicas 150g
+- snack-5.jpg -> Combo Snacks Doritos / Casino / Sublime
+- snack-6.jpg -> Dulces Variados Sublime / Oreo / Ambrosoli
+
+PACKS (packs.html):
+- pack-1.jpg -> Pack Risas y Copas
+- pack-2.jpg -> Pack para compartir
+- pack-3.jpg -> Pack de celebracion
+- pack-4.jpg -> Pack de snacks
+- pack-5.jpg -> Pack reunion
+- pack-6.jpg -> Pack especial
+
+Si quieres cambiar alguna foto mas adelante, solo reemplaza el archivo en esta carpeta usando exactamente el mismo nombre.
