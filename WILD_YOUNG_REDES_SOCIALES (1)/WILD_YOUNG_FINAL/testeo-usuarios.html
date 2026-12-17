@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulario de testeo de usuarios de Wild Young.">
+  <title>Testeo de usuarios | Wild Young</title>
+  <link rel="stylesheet" href="styles.css">
+<script src="age-gate.js"></script>
+ </head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="nav-caption wild-logo" href="index.html" aria-label="Wild Young - Inicio"><img src="assets/images/logo-wild-young.webp" alt="Wild Young" width="170" height="57"></a>
+      <button aria-label="Abrir menú" class="menu-toggle" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Todo</a></li>
+        <li><a href="licores.html">Licores</a></li>
+        <li><a href="snacks.html">Snacks</a></li>
+        <li><a href="juegos.html">Juegos</a></li>
+        <li><a href="packs.html">Packs</a></li>
+      </ul>
+      <form class="nav-search" action="buscar.html" method="get" role="search">
+     <input type="search" name="q" placeholder="Buscar bebidas, snacks..." aria-label="Buscar productos"/>
+     <button type="submit" aria-label="Buscar">⌕</button>
+    </form>
+    <div class="nav-actions">
+        <a aria-label="Mi cuenta" class="nav-icon" href="cuenta.html"><span class="account-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.8 20c.6-3.6 3.2-5.5 7.2-5.5s6.6 1.9 7.2 5.5"></path></svg></span></a>
+        <a aria-label="Carrito" class="nav-icon" href="carrito.html">🛒</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-title">Testeo de usuarios</div>
+    <section class="section">
+      <div class="container test-intro">
+        <p class="eyebrow">TU OPINIÓN NOS AYUDA A MEJORAR</p>
+        <h1>¡Gracias por probar Wild Young!</h1>
+        <p>Somos un grupo de estudiantes de ISIL y estamos buscando feedback para mejorar nuestra página web. Este sitio propone una experiencia de compra rápida de bebidas, piqueos y adicionales para reuniones y previas.</p>
+        <p>Navega con libertad y realiza las actividades indicadas. No hay respuestas correctas o incorrectas: queremos conocer tu experiencia real.</p>
+        <div class="notice">
+          <strong>Importante:</strong> esta es una demostración académica. Los pagos son simulados y no se realizan cobros reales.
+        </div>
+        <a class="btn btn-primary" href="edad.html">COMENZAR A EXPLORAR LA WEB</a>
+      </div>
+    </section>
+
+    <section class="section test-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">ACTIVIDADES</p>
+          <h2>Recorre la página a tu ritmo</h2>
+          <p class="muted">Cuando termines cada actividad, puedes marcarla como realizada.</p>
+        </div>
+        <div class="test-tasks">
+          <label class="test-task"><input type="checkbox"> Navega por las opciones de la cabecera de la página.</label>
+          <label class="test-task"><input type="checkbox"> Explora las secciones de Licores y Packs.</label>
+          <label class="test-task"><input type="checkbox"> Selecciona uno o más productos y agrégalos al carrito.</label>
+          <label class="test-task"><input type="checkbox"> Revisa el carrito y escoge una opción de pago.</label>
+          <label class="test-task"><input type="checkbox"> Completa la compra de demostración y entra al seguimiento del pedido.</label>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">ENCUESTA FINAL</p>
+          <h2>Cuéntanos cómo fue tu experiencia</h2>
+          <p class="muted">Responde con sinceridad. Tus comentarios serán utilizados únicamente para mejorar el proyecto académico.</p>
+        </div>
+        <form class="form-panel user-test-form" id="user-test-form">
+          <div class="field">
+            <label for="visual-feedback">1. ¿Qué te transmitió el diseño visual de la página? ¿Sientes que va con la onda de una previa o le cambiarías algo?</label>
+            <textarea id="visual-feedback" name="visual" rows="4" required placeholder="Cuéntanos qué te pareció el diseño, los colores y el estilo visual..."></textarea>
+          </div>
+          <div class="field">
+            <label for="liked-feedback">2. ¿Qué fue lo que más te gustó de la experiencia en la web?</label>
+            <textarea id="liked-feedback" name="liked" rows="3" required placeholder="¿Qué parte te pareció más útil o agradable?"></textarea>
+          </div>
+          <div class="field">
+            <label for="difficulty-feedback">3. ¿Tuviste alguna dificultad al navegar, agregar productos o finalizar la compra?</label>
+            <textarea id="difficulty-feedback" name="difficulty" rows="3" placeholder="Si algo no fue claro o no funcionó como esperabas, descríbelo..."></textarea>
+          </div>
+          <div class="field">
+            <label for="improvement-feedback">4. ¿Qué mejorarías o agregarías a la página?</label>
+            <textarea id="improvement-feedback" name="improvement" rows="3" placeholder="Puedes sugerir cambios en la navegación, información, diseño o proceso de compra..."></textarea>
+          </div>
+          <div class="field">
+            <label for="rating-feedback">5. En general, ¿cómo calificarías tu experiencia?</label>
+            <select id="rating-feedback" name="rating" required>
+              <option value="">Selecciona una calificación</option>
+              <option value="1 - Muy mala">1 - Muy mala</option>
+              <option value="2 - Mala">2 - Mala</option>
+              <option value="3 - Regular">3 - Regular</option>
+              <option value="4 - Buena">4 - Buena</option>
+              <option value="5 - Muy buena">5 - Muy buena</option>
+            </select>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">DESCARGAR MIS RESPUESTAS</button>
+            <button class="btn btn-light" type="reset">LIMPIAR FORMULARIO</button>
+          </div>
+          <p class="muted test-privacy">No solicitamos tu nombre, correo ni datos personales. Al enviar, se descargará un archivo de texto con tus respuestas para que puedas compartirlo con el equipo.</p>
+          <p class="notice hidden" id="test-success" role="status">¡Gracias! Tus respuestas se descargaron correctamente.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="nav-caption wild-logo" href="index.html" aria-label="Wild Young - Inicio"><img src="assets/images/logo-wild-young.webp" alt="Wild Young" width="170" height="57"></a>
+          <p class="muted" style="color:#bbb;margin-top:12px">Todo lo que necesitas para compartir, en un solo lugar.</p>
+        </div>
+        <div>
+          <h3>Explora</h3>
+          <nav class="footer-links">
+            <a href="licores.html">Licores</a><a href="snacks.html">Snacks</a>
+            <a href="juegos.html">Juegos</a><a href="packs.html">Packs</a>
+          </nav>
+        </div>
+        <div>
+          <h3>Tu compra</h3>
+          <nav class="footer-links">
+            <a href="carrito.html">Carrito</a><a href="seguimiento.html">Seguimiento de pedido</a>
+          </nav>
+        </div>
+      </div>
+      <div class="copyright">© 2026 Wild Young. Proyecto académico de Diseño UI y Experiencia de Usuario.</div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
